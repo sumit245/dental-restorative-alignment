@@ -92,7 +92,7 @@ runs/
 wandb/
 mlruns/
 tensorboard/
-models/
+/models/
 *.ckpt
 *.pth
 *.pt
@@ -139,3 +139,17 @@ test-results/
 .claude/local/
 .claude/cache/
 .claude/logs/
+
+# ==========================================
+# DentRecon — patient data & runtime state
+# ==========================================
+
+# Scan data may contain PHI: never commit contents, only structure.
+datasets/raw/*
+datasets/processed/*
+datasets/reference/*
+datasets/splits/*
+!datasets/*/.gitkeep
+
+# Local audit logs / runtime state
+var/
