@@ -1,0 +1,141 @@
+# ==========================================
+# OS / IDE
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==========================================
+# Claude Code - Local Configuration
+# ==========================================
+
+.claude/settings.local.json
+settings.local.json
+claude.local.md
+
+# ==========================================
+# Environment / Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+.venv/
+venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Node.js
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.npm/
+.yarn/
+.pnpm-store/
+
+# ==========================================
+# Build / Generated Files
+# ==========================================
+
+dist/
+build/
+out/
+target/
+.cache/
+.tmp/
+temp/
+*.log
+
+# ==========================================
+# Jupyter
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# ML / AI Generated Artifacts
+# ==========================================
+
+checkpoints/
+runs/
+wandb/
+mlruns/
+tensorboard/
+models/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# ==========================================
+# Large / Generated Dataset Files
+# ==========================================
+
+# Uncomment if datasets should NOT be committed:
+# datasets/
+
+*.tmp
+*.bak
+*.cache
+
+# ==========================================
+# 3D / CAD Generated Files
+# ==========================================
+
+# Temporary mesh exports
+*.tmp.stl
+*.tmp.obj
+*.tmp.ply
+
+# Blender temporary files
+*.blend1
+*.blend2
+
+# ==========================================
+# Coverage / Test Reports
+# ==========================================
+
+coverage.xml
+coverage.json
+junit.xml
+test-results/
+.pytest_cache/
+
+# ==========================================
+# Local Claude / Agent Runtime Files
+# ==========================================
+
+.claude/local/
+.claude/cache/
+.claude/logs/
